@@ -2,652 +2,276 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Letícia &amp; Eduardo — Almoço de Casamento</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letícia Ester & Carlos Eduardo – Almoço de casamento</title>
+<meta name="description" content="Você é nosso convidado! Almoço de casamento de Letícia Ester e Carlos Eduardo, 06/03/2027. Confirme sua presença até 15/02/2027.">
+<meta property="og:title" content="Letícia Ester & Carlos Eduardo – Almoço de casamento">
+<meta property="og:description" content="06 de março de 2027. Confirme sua presença até 15/02.">
+<meta property="og:image" content="fotos/por-do-sol.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,440;0,9..144,560;1,9..144,440;1,9..144,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --cream:#F4EDE0;
-    --cream-2:#EDE3D0;
-    --walnut:#3E2A1C;
-    --walnut-2:#5A3A26;
-    --oak:#8C6239;
-    --oak-light:#C9A876;
-    --sage:#707A55;
-    --sage-dark:#535C3D;
-    --ink:#2C2018;
-    --paper:#FBF8F2;
-    --line: rgba(62,42,28,0.18);
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --cream:#241A12;
-      --cream-2:#2C2015;
-      --walnut:#EFE4D3;
-      --walnut-2:#D9C7AC;
-      --oak:#C9A876;
-      --oak-light:#8C6239;
-      --sage:#9AA579;
-      --sage-dark:#B4BC94;
-      --ink:#F1E8D9;
-      --paper:#2A1F15;
-      --line: rgba(239,228,211,0.18);
-    }
-  }
-  :root[data-theme="dark"]{
-    --cream:#241A12;
-    --cream-2:#2C2015;
-    --walnut:#EFE4D3;
-    --walnut-2:#D9C7AC;
-    --oak:#C9A876;
-    --oak-light:#8C6239;
-    --sage:#9AA579;
-    --sage-dark:#B4BC94;
-    --ink:#F1E8D9;
-    --paper:#2A1F15;
-    --line: rgba(239,228,211,0.18);
-  }
+:root{
+  --nogueira:#3a2a20;
+  --madeira:#7a5237;
+  --carvalho:#d9bf9b;
+  --linho:#f6f0e6;
+  --musgo:#5f7253;
+  --texto:#3a2a20;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Nunito Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--texto);background:var(--linho);line-height:1.65;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--musgo);outline-offset:3px}
 
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
-  body{
-    background-color:var(--cream);
-    background-image:
-      repeating-linear-gradient(100deg, rgba(140,98,57,0.05) 0px, rgba(140,98,57,0.05) 2px, transparent 2px, transparent 46px),
-      repeating-linear-gradient(100deg, rgba(90,58,38,0.045) 0px, rgba(90,58,38,0.045) 1px, transparent 1px, transparent 19px),
-      linear-gradient(180deg, var(--cream) 0%, var(--cream-2) 100%);
-    color:var(--ink);
-    font-family:'Karla', -apple-system, sans-serif;
-    font-size:17px;
-    line-height:1.65;
-    min-height:100vh;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3, .display{
-    font-family:'Fraunces', Georgia, serif;
-    font-weight:440;
-    color:var(--walnut);
-    margin:0;
-  }
-  a{color:var(--sage-dark);}
+/* textura de madeira */
+.madeira{
+  background-color:var(--nogueira);
+  background-image:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 46px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 1px,transparent 1px 23px),
+    linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.2));
+  color:var(--linho);
+}
 
-  .wrap{
-    max-width:620px;
-    margin:0 auto;
-    padding:0 24px 100px;
-  }
+/* HERO */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(58,42,32,.15) 0%,rgba(58,42,32,.25) 45%,rgba(40,28,20,.9) 100%)}
+.hero-txt{position:relative;z-index:1;padding:0 1.5rem 12vh;max-width:900px;margin:0 auto;width:100%;text-align:center}
+.hero p.conv{font-family:var(--serif);font-style:italic;font-size:1.35rem;margin-bottom:.4rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,9.5vw,5.5rem);line-height:.95;letter-spacing:.01em}
+.hero h1 span{display:block;font-style:italic;font-weight:500;font-size:.5em;margin:.15em 0}
+.hero .data{margin-top:1.6rem;font-family:var(--serif);font-size:1.6rem}
+.btn{display:inline-block;margin-top:1.8rem;background:var(--carvalho);color:var(--nogueira);font-weight:600;text-decoration:none;padding:.9rem 2rem;border-radius:3px;border:0;font:inherit;font-weight:600;cursor:pointer;transition:background .2s}
+.btn:hover{background:#e8d3b2}
 
-  /* ---------- HERO ---------- */
-  .hero{
-    padding:88px 0 48px;
-    text-align:center;
-  }
-  .hero .kicker{
-    font-family:'Karla',sans-serif;
-    font-size:14px;
-    letter-spacing:0.04em;
-    color:var(--sage-dark);
-    margin-bottom:22px;
-  }
-  .hero .names{
-    font-size:clamp(42px, 10vw, 68px);
-    font-style:italic;
-    font-weight:440;
-    line-height:1.05;
-    letter-spacing:-0.01em;
-  }
-  .hero .amp{
-    color:var(--oak);
-    padding:0 6px;
-  }
-  .hero .tagline{
-    margin-top:20px;
-    font-size:18px;
-    color:var(--walnut-2);
-    max-width:420px;
-    margin-left:auto;
-    margin-right:auto;
-  }
-  .hero .datechip{
-    display:inline-block;
-    margin-top:30px;
-    padding:9px 22px;
-    border:1px solid var(--line);
-    border-radius:999px;
-    font-size:14px;
-    color:var(--walnut);
-    background:var(--paper);
-  }
+/* SEÇÕES */
+section{padding:5rem 1.5rem}
+.wrap{max-width:1000px;margin:0 auto}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.1;margin-bottom:1.2rem}
+.lead{max-width:60ch}
 
-  .grain-divider{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    margin:8px 0 0;
-  }
-  .grain-divider svg{ width:120px; height:14px; opacity:0.55; }
+/* INFO */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2.5rem;margin-top:2.5rem}
+.info div{border-left:3px solid var(--carvalho);padding-left:1.2rem}
+.info h3{font-family:var(--serif);font-size:1.5rem;color:var(--carvalho);margin-bottom:.3rem}
+.info p{opacity:.92}
 
-  /* ---------- SECTION ---------- */
-  section{
-    padding:52px 0;
-    border-top:1px solid var(--line);
-  }
-  section h2{
-    font-size:28px;
-    font-style:italic;
-    margin-bottom:18px;
-  }
-  .about p{
-    color:var(--walnut-2);
-    font-size:17px;
-  }
+/* ESPAÇO */
+.espaco{background:var(--linho)}
+.galeria{display:grid;grid-template-columns:repeat(6,1fr);gap:.8rem;margin-top:2.5rem}
+.galeria figure{overflow:hidden;border-radius:3px;background:var(--carvalho)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.03)}
+.g1{grid-column:span 4;aspect-ratio:3/2}
+.g2{grid-column:span 2;aspect-ratio:3/4}
+.g3{grid-column:span 2;aspect-ratio:3/4}
+.g4{grid-column:span 2;aspect-ratio:3/4}
+.g5{grid-column:span 2;aspect-ratio:3/4}
+.galeria figcaption{display:none}
+.legenda{margin-top:1.2rem;font-style:italic;font-family:var(--serif);font-size:1.25rem;color:var(--madeira)}
+@media(max-width:700px){
+  .galeria{grid-template-columns:1fr 1fr}
+  .g1{grid-column:span 2}
+  .g2,.g3,.g4,.g5{grid-column:span 1}
+}
 
-  .info-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:14px;
-    margin-top:8px;
-  }
-  @media (max-width:520px){ .info-grid{ grid-template-columns:1fr; } }
-  .info-card{
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-radius:4px;
-    padding:20px 20px;
-  }
-  .info-card .label{
-    font-size:13px;
-    color:var(--sage-dark);
-    margin-bottom:6px;
-  }
-  .info-card .value{
-    font-family:'Fraunces',serif;
-    font-size:20px;
-    color:var(--walnut);
-  }
-  .info-card .sub{
-    font-size:14px;
-    color:var(--walnut-2);
-    margin-top:4px;
-  }
+/* RSVP */
+.rsvp .wrap{max-width:620px}
+form{margin-top:2rem;display:grid;gap:1.4rem}
+label,legend{font-weight:600;display:block;margin-bottom:.4rem}
+input[type=text],input[type=number],textarea{width:100%;font:inherit;padding:.85rem 1rem;border:1px solid var(--carvalho);background:#fffaf2;color:var(--texto);border-radius:3px}
+textarea{min-height:90px;resize:vertical}
+fieldset{border:0}
+.opcoes{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.opcoes label{margin:0;font-weight:400}
+.opcoes input{position:absolute;opacity:0}
+.opcoes span{display:block;text-align:center;padding:.9rem;border:1px solid var(--carvalho);border-radius:3px;background:#fffaf2;cursor:pointer;transition:all .2s}
+.opcoes input:checked+span{background:var(--nogueira);color:var(--linho);border-color:var(--nogueira)}
+.opcoes input:focus-visible+span{outline:3px solid var(--musgo);outline-offset:3px}
+.dica{font-size:.9rem;opacity:.75;margin-top:.3rem}
+#extra{display:none;gap:1.4rem}
+#extra.on{display:grid}
+.rsvp .btn{background:var(--nogueira);color:var(--linho);justify-self:start;margin-top:.5rem}
+.rsvp .btn:hover{background:var(--madeira)}
+.erro{color:#9b2c1d;font-size:.95rem;display:none}
+.rsvp{background:#ece2d0}
 
-  /* ---------- FORM ---------- */
-  .rsvp-intro p{ color:var(--walnut-2); }
-  .deadline{
-    font-size:14px;
-    color:var(--sage-dark);
-    margin-top:-6px;
-    margin-bottom:24px;
-  }
+/* RODAPÉ */
+footer{text-align:center;padding:3rem 1.5rem;font-family:var(--serif);font-size:1.3rem}
+footer small{display:block;font-family:var(--sans);font-size:.85rem;opacity:.7;margin-top:.4rem}
 
-  label{
-    display:block;
-    font-size:14px;
-    color:var(--walnut);
-    margin-bottom:6px;
-    margin-top:20px;
-  }
-  input[type="text"], select{
-    width:100%;
-    padding:12px 14px;
-    border:1px solid var(--line);
-    border-radius:3px;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Karla',sans-serif;
-    font-size:16px;
-  }
-  input[type="text"]:focus, select:focus{
-    outline:2px solid var(--oak);
-    outline-offset:1px;
-  }
-
-  .toggle-row{
-    display:flex;
-    gap:10px;
-    margin-top:8px;
-  }
-  .toggle-btn{
-    flex:1;
-    padding:13px;
-    text-align:center;
-    border:1px solid var(--line);
-    border-radius:3px;
-    background:var(--paper);
-    color:var(--walnut);
-    cursor:pointer;
-    font-family:'Karla',sans-serif;
-    font-size:15px;
-    transition:background 0.15s, color 0.15s, border-color 0.15s;
-  }
-  .toggle-btn.active{
-    background:var(--sage-dark);
-    border-color:var(--sage-dark);
-    color:var(--paper);
-  }
-
-  #companionsBlock{ display:none; margin-top:8px; }
-  #companionsBlock.show{ display:block; }
-
-  .companion-row{
-    display:grid;
-    grid-template-columns:1fr 130px 32px;
-    gap:8px;
-    margin-top:10px;
-    align-items:center;
-  }
-  @media (max-width:480px){
-    .companion-row{ grid-template-columns:1fr; }
-    .companion-row .remove-btn{ justify-self:end; }
-  }
-  .remove-btn{
-    width:32px; height:44px;
-    border:none;
-    background:transparent;
-    color:var(--walnut-2);
-    font-size:20px;
-    cursor:pointer;
-    line-height:1;
-  }
-  .remove-btn:hover{ color:var(--sage-dark); }
-
-  .add-companion{
-    margin-top:16px;
-    background:none;
-    border:1px dashed var(--oak);
-    color:var(--walnut);
-    padding:11px 16px;
-    border-radius:3px;
-    cursor:pointer;
-    font-family:'Karla',sans-serif;
-    font-size:14px;
-    width:100%;
-  }
-  .add-companion:hover{ background:rgba(140,98,57,0.08); }
-
-  .submit-btn{
-    margin-top:32px;
-    width:100%;
-    padding:16px;
-    background:var(--walnut);
-    color:var(--cream);
-    border:none;
-    border-radius:3px;
-    font-family:'Fraunces',serif;
-    font-style:italic;
-    font-size:18px;
-    cursor:pointer;
-  }
-  .submit-btn:hover{ background:var(--walnut-2); }
-  .submit-btn:disabled{ opacity:0.5; cursor:not-allowed; }
-
-  .form-note{
-    font-size:13px;
-    color:var(--walnut-2);
-    margin-top:14px;
-    text-align:center;
-  }
-
-  .count-line{
-    margin-top:26px;
-    font-size:14px;
-    color:var(--sage-dark);
-    text-align:center;
-  }
-
-  /* ---------- CONFIRMATION ---------- */
-  #confirmState{ display:none; text-align:center; padding:20px 0 8px; }
-  #confirmState.show{ display:block; }
-  #confirmState .display{
-    font-size:26px;
-    font-style:italic;
-  }
-  #confirmState p{ color:var(--walnut-2); margin-top:10px; }
-
-  footer{
-    text-align:center;
-    padding:60px 0 0;
-    font-family:'Fraunces',serif;
-    font-style:italic;
-    font-size:16px;
-    color:var(--walnut-2);
-  }
-
-  .offline-note{
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-radius:4px;
-    padding:16px 18px;
-    font-size:14px;
-    color:var(--walnut-2);
-    margin-top:20px;
-    display:none;
-  }
-  .offline-note.show{ display:block; }
-
-  /* ---------- MODAL ---------- */
-  .modal-overlay{
-    display:none;
-    position:fixed;
-    inset:0;
-    background:rgba(44,32,24,0.55);
-    align-items:center;
-    justify-content:center;
-    padding:20px;
-    z-index:50;
-  }
-  .modal-overlay.show{ display:flex; }
-  .modal-card{
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-radius:6px;
-    max-width:380px;
-    width:100%;
-    padding:34px 28px 28px;
-    text-align:center;
-    box-shadow:0 18px 50px rgba(44,32,24,0.35);
-  }
-  .modal-check{
-    width:52px; height:52px;
-    margin:0 auto 14px;
-  }
-  .modal-check svg{ width:100%; height:100%; }
-  .modal-card .display{ font-size:24px; }
-  .modal-card p{ color:var(--walnut-2); font-size:15px; margin-top:8px; }
-  .modal-wa-btn{
-    display:block;
-    margin-top:22px;
-    padding:13px;
-    background:#3E2A1C;
-    color:var(--cream);
-    border-radius:3px;
-    text-decoration:none;
-    font-family:'Karla',sans-serif;
-    font-size:15px;
-  }
-  .modal-wa-btn:hover{ background:var(--walnut-2); }
-  .modal-close{
-    margin-top:12px;
-    background:none;
-    border:none;
-    color:var(--walnut-2);
-    font-family:'Karla',sans-serif;
-    font-size:14px;
-    cursor:pointer;
-    padding:8px;
-  }
+/* POP-UP */
+.modal{position:fixed;inset:0;background:rgba(40,28,20,.7);display:none;align-items:center;justify-content:center;padding:1.5rem;z-index:50}
+.modal.on{display:flex}
+.caixa{background:var(--linho);max-width:440px;width:100%;padding:2.2rem 1.8rem;border-radius:4px;text-align:center;border-top:6px solid var(--musgo);animation:sobe .35s ease}
+@keyframes sobe{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+.caixa h3{font-family:var(--serif);font-size:2rem;margin-bottom:.6rem}
+.caixa .btn{margin:.4rem .2rem 0}
+.caixa .sec{background:transparent;border:1px solid var(--madeira);color:var(--madeira)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <div class="hero">
-    <div class="kicker">um convite simples, com carinho</div>
-    <h1 class="names">Letícia<span class="amp">&amp;</span>Eduardo</h1>
-    <p class="tagline">Vamos nos casar — e queremos celebrar com um almoço em boa companhia, sem deixar a data passar em branco.</p>
-    <div class="datechip">Março de 2027</div>
+<header class="hero">
+  <img src="fotos/por-do-sol.jpg" alt="Pôr do sol atrás da pérgola de madeira com cortinas brancas">
+  <div class="hero-txt">
+    <p class="conv">Você é nosso convidado para o almoço de casamento de</p>
+    <h1>Letícia Ester <span>e</span> Carlos Eduardo</h1>
+    <p class="data">06 de março de 2027</p>
+    <a class="btn" href="#presenca">Confirmar presença</a>
   </div>
+</header>
 
-  <div class="grain-divider">
-    <svg viewBox="0 0 120 14" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0 7 Q 15 1, 30 7 T 60 7 T 90 7 T 120 7" fill="none" stroke="#8C6239" stroke-width="1.4"/>
-    </svg>
-  </div>
-
-  <section class="about">
-    <h2>O almoço</h2>
-    <p>Não vai ser uma grande festa — é um almoço tranquilo, entre pessoas queridas, para celebrar juntos esse início. Queremos ter vocês por perto nessa mesa.</p>
-  </section>
-
-  <section class="when-where">
-    <h2>Quando e onde</h2>
-    <div class="info-grid">
-      <div class="info-card">
-        <div class="label">Data</div>
-        <div class="value">Março de 2027</div>
-        <div class="sub">Data exata em breve</div>
+<section class="madeira" id="informacoes">
+  <div class="wrap">
+    <h2>Um almoço para celebrar com quem a gente gosta</h2>
+    <p class="lead">Vai ser um almoço simples, entre família e amigos, em um espaço aberto com piscina, jardim e muito verde. Queremos você com a gente.</p>
+    <div class="info">
+      <div>
+        <h3>Quando</h3>
+        <p>Sábado, 06 de março de 2027</p>
       </div>
-      <div class="info-card">
-        <div class="label">Horário</div>
-        <div class="value">A confirmar</div>
-        <div class="sub">Avisaremos por aqui</div>
+      <div>
+        <h3>Onde</h3>
+        <!-- TROQUE AQUI PELO ENDEREÇO REAL -->
+        <p id="endereco">Endereço em breve</p>
       </div>
-      <div class="info-card" style="grid-column:1 / -1;">
-        <div class="label">Local</div>
-        <div class="value">A confirmar</div>
-        <div class="sub">O endereço será divulgado mais perto da data</div>
+      <div>
+        <h3>Confirmação</h3>
+        <p>Confirme sua presença até 15/02/2027, aqui no site.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="rsvp">
+<section class="espaco" id="espaco">
+  <div class="wrap">
+    <h2>O espaço</h2>
+    <p class="lead">Pérgola de madeira com cortinas brancas, área de descanso ao lado da piscina, gramado amplo para as mesas e um pôr do sol que vale a visita.</p>
+    <div class="galeria">
+      <figure class="g1"><img src="fotos/perg-cortinas.jpg" alt="Pérgola com cortinas brancas e cadeiras, com a piscina ao fundo" loading="lazy"></figure>
+      <figure class="g2"><img src="fotos/perg-piscina.jpg" alt="Pérgola ao lado da piscina, com mesas no gramado" loading="lazy"></figure>
+      <figure class="g3"><img src="fotos/por-do-sol.jpg" alt="Pôr do sol ao lado da pérgola" loading="lazy"></figure>
+      <figure class="g4"><img src="fotos/piscina-noite.jpg" alt="Piscina iluminada ao entardecer" loading="lazy"></figure>
+    </div>
+    <p class="legenda">Cadeiras, sombra e piscina para ficar à vontade.</p>
+  </div>
+</section>
+
+<section class="rsvp" id="presenca">
+  <div class="wrap">
     <h2>Confirme sua presença</h2>
-    <div class="rsvp-intro">
-      <p>Para organizar o almoço direitinho, pedimos que confirme até o início de fevereiro.</p>
-    </div>
-    <div class="deadline">Prazo para confirmação: 5 de fevereiro de 2027</div>
+    <p>Responda até 15/02/2027. Isso nos ajuda a organizar tudo com carinho.</p>
 
-    <form id="rsvpForm" name="rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="rsvp">
-      <input type="hidden" id="attendingField" name="attending" value="Sim">
-      <textarea name="companions" id="companionsField" style="position:absolute;left:-9999px;" aria-hidden="true"></textarea>
-      <p style="position:absolute;left:-9999px;" aria-hidden="true">
-        <label>Não preencha: <input name="bot-field"></label>
-      </p>
+    <form name="presenca" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
+      <input type="hidden" name="form-name" value="presenca">
+      <p hidden><label>Não preencha: <input name="bot-field"></label></p>
 
-      <label for="guestName">Seu nome</label>
-      <input type="text" id="guestName" name="guestName" required placeholder="Nome completo">
-
-      <label>Vai comparecer?</label>
-      <div class="toggle-row">
-        <div class="toggle-btn active" data-value="sim" id="btnSim">Sim, vou!</div>
-        <div class="toggle-btn" data-value="nao" id="btnNao">Não vou poder</div>
+      <div>
+        <label for="nome">Seu nome completo</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" required>
       </div>
 
-      <div id="companionsBlock" class="show">
-        <label style="margin-top:26px;">Vai levar acompanhante?</label>
-        <div id="companionsList"></div>
-        <button type="button" class="add-companion" id="addCompanionBtn">+ Adicionar acompanhante</button>
+      <fieldset>
+        <legend>Você vai?</legend>
+        <div class="opcoes">
+          <label><input type="radio" name="vai" value="Sim" required><span>Sim, vou</span></label>
+          <label><input type="radio" name="vai" value="Não"><span>Não posso ir</span></label>
+        </div>
+      </fieldset>
+
+      <div id="extra">
+        <div>
+          <label for="qtd">Quantas pessoas vão com você?</label>
+          <input type="number" id="qtd" name="acompanhantes_qtd" min="0" max="10" value="0">
+          <p class="dica">Não conte você. Se for só você, deixe 0.</p>
+        </div>
+        <div>
+          <label for="nomes">Nome dos acompanhantes</label>
+          <textarea id="nomes" name="acompanhantes_nomes" placeholder="Ex.: Maria (esposa), João (filho)"></textarea>
+        </div>
       </div>
 
-      <button type="submit" class="submit-btn" id="submitBtn">Confirmar presença</button>
-      <div class="form-note">Sua confirmação é enviada direto para Letícia e Eduardo.</div>
-      <div class="offline-note" id="offlineNote">Não foi possível salvar sua confirmação agora. Tente novamente em alguns minutos, ou avise Letícia e Eduardo diretamente.</div>
+      <p class="erro" id="erro">Não foi possível enviar agora. Tente de novo ou fale com a Letícia pelo WhatsApp.</p>
+      <button class="btn" type="submit">Enviar confirmação</button>
     </form>
+  </div>
+</section>
 
-    <div id="confirmState">
-      <div class="display" id="confirmTitle">Presença confirmada!</div>
-      <p id="confirmSub">Obrigado por confirmar — até lá!</p>
-    </div>
-  </section>
+<footer class="madeira">
+  Letícia Ester & Carlos Eduardo
+  <small>06/03/2027</small>
+</footer>
 
-  <footer>Com carinho,<br>Letícia &amp; Eduardo</footer>
-
-</div>
-
-<div class="modal-overlay" id="modalOverlay">
-  <div class="modal-card">
-    <div class="modal-check">
-      <svg viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="26" cy="26" r="24" fill="none" stroke="#707A55" stroke-width="2.5"/>
-        <path d="M15 27 L23 35 L38 18" fill="none" stroke="#707A55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </div>
-    <div class="display" id="modalTitle">Confirmado!</div>
-    <p id="modalSub">Obrigado por confirmar.</p>
-    <a id="modalWhatsApp" class="modal-wa-btn" href="#" target="_blank" rel="noopener">Abrir WhatsApp para avisar</a>
-    <button type="button" class="modal-close" id="modalClose">Fechar</button>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitulo">
+  <div class="caixa">
+    <h3 id="mtitulo">Presença confirmada!</h3>
+    <p id="mtexto"></p>
+    <a class="btn" id="zap" target="_blank" rel="noopener" href="#">Avisar a Letícia no WhatsApp</a>
+    <button class="btn sec" id="fechar" type="button">Fechar</button>
   </div>
 </div>
 
 <script>
-(function(){
-  var companionCount = 0;
-  var attending = true;
+const WHATS = '5511933088393';
+const form = document.getElementById('form');
+const extra = document.getElementById('extra');
+const modal = document.getElementById('modal');
 
-  var companionsList = document.getElementById('companionsList');
-  var companionsBlock = document.getElementById('companionsBlock');
-  var btnSim = document.getElementById('btnSim');
-  var btnNao = document.getElementById('btnNao');
-  var addBtn = document.getElementById('addCompanionBtn');
-  var form = document.getElementById('rsvpForm');
-  var submitBtn = document.getElementById('submitBtn');
-  var confirmState = document.getElementById('confirmState');
-  var confirmTitle = document.getElementById('confirmTitle');
-  var confirmSub = document.getElementById('confirmSub');
-  var offlineNote = document.getElementById('offlineNote');
-  var attendingField = document.getElementById('attendingField');
-  var companionsField = document.getElementById('companionsField');
-  var modalOverlay = document.getElementById('modalOverlay');
-  var modalTitle = document.getElementById('modalTitle');
-  var modalSub = document.getElementById('modalSub');
-  var modalWhatsApp = document.getElementById('modalWhatsApp');
-  var modalClose = document.getElementById('modalClose');
-  var WHATSAPP_NUMBER = '5511933088393';
-  var RELATION_LABEL = { conjuge:'Cônjuge/Esposo(a)', namorado:'Namorado(a)', filho:'Filho(a)', convidado:'Convidado' };
+form.addEventListener('change', e => {
+  if (e.target.name === 'vai') extra.classList.toggle('on', e.target.value === 'Sim');
+});
 
-  modalClose.addEventListener('click', function(){
-    modalOverlay.classList.remove('show');
-  });
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const dados = new FormData(form);
+  const nome = (dados.get('nome') || '').trim();
+  const vai = dados.get('vai');
+  const qtd = dados.get('acompanhantes_qtd') || '0';
+  const nomes = (dados.get('acompanhantes_nomes') || '').trim();
+  document.getElementById('erro').style.display = 'none';
 
-  function addCompanionRow(){
-    companionCount++;
-    var id = 'comp_' + companionCount;
-    var row = document.createElement('div');
-    row.className = 'companion-row';
-    row.dataset.rowId = id;
-    row.innerHTML =
-      '<input type="text" placeholder="Nome do acompanhante" data-role="name">' +
-      '<select data-role="relation">' +
-        '<option value="conjuge">Cônjuge/Esposo(a)</option>' +
-        '<option value="namorado">Namorado(a)</option>' +
-        '<option value="filho">Filho(a)</option>' +
-        '<option value="convidado">Outro convidado</option>' +
-      '</select>' +
-      '<button type="button" class="remove-btn" aria-label="Remover">×</button>';
-    row.querySelector('.remove-btn').addEventListener('click', function(){
-      row.remove();
-    });
-    companionsList.appendChild(row);
-  }
-  addBtn.addEventListener('click', addCompanionRow);
-
-  btnSim.addEventListener('click', function(){
-    attending = true;
-    attendingField.value = 'Sim';
-    btnSim.classList.add('active');
-    btnNao.classList.remove('active');
-    companionsBlock.classList.add('show');
-  });
-  btnNao.addEventListener('click', function(){
-    attending = false;
-    attendingField.value = 'Não';
-    btnNao.classList.add('active');
-    btnSim.classList.remove('active');
-    companionsBlock.classList.remove('show');
-  });
-
-  // start with one companion row ready
-  addCompanionRow();
-
-  function buildWhatsAppText(entry){
-    var lines = [
-      'Confirmação — Almoço de Casamento',
-      'Nome: ' + entry.name,
-      'Vai comparecer: ' + (entry.attending ? 'Sim' : 'Não')
-    ];
-    if (entry.attending){
-      if (entry.companions.length){
-        lines.push('Acompanhantes:');
-        entry.companions.forEach(function(c){
-          lines.push('- ' + c.name + ' (' + (RELATION_LABEL[c.relation] || c.relation) + ')');
-        });
-      } else {
-        lines.push('Acompanhantes: nenhum');
-      }
-    }
-    return lines.join('\n');
-  }
-
-  function encodeFormData(data){
-    return Object.keys(data).map(function(key){
-      return encodeURIComponent(key) + '=' + encodeURIComponent(data[key]);
-    }).join('&');
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = document.getElementById('guestName').value.trim();
-    if (!name) return;
-
-    var companions = [];
-    if (attending){
-      companionsList.querySelectorAll('.companion-row').forEach(function(row){
-        var cname = row.querySelector('[data-role="name"]').value.trim();
-        var rel = row.querySelector('[data-role="relation"]').value;
-        if (cname) companions.push({ name: cname, relation: rel });
-      });
-    }
-
-    var entry = { name: name, attending: attending, companions: companions };
-
-    // fill the hidden field Netlify will store, in readable form
-    companionsField.value = companions.length
-      ? companions.map(function(c){ return c.name + ' (' + (RELATION_LABEL[c.relation] || c.relation) + ')'; }).join(', ')
-      : 'Nenhum';
-
-    var waText = encodeURIComponent(buildWhatsAppText(entry));
-    var waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + waText;
-    modalWhatsApp.href = waUrl;
-    // Open immediately, still inside the click's user-gesture window, so browsers don't block it.
-    window.open(waUrl, '_blank');
-
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Enviando...';
-
-    var payload = {
-      'form-name': 'rsvp',
-      guestName: name,
-      attending: attendingField.value,
-      companions: companionsField.value,
-      'bot-field': ''
-    };
-
-    fetch('/', {
+  try {
+    const r = await fetch('/', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: encodeFormData(payload)
-    })
-      .then(function(){ showConfirmation(entry); })
-      .catch(function(){
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Confirmar presença';
-        offlineNote.classList.add('show');
-        showConfirmation(entry);
-      });
-  });
-
-  function showConfirmation(entry){
-    form.style.display = 'none';
-    confirmState.classList.add('show');
-    if (entry.attending){
-      confirmTitle.textContent = 'Presença confirmada!';
-      confirmSub.textContent = entry.companions.length
-        ? 'Você e mais ' + entry.companions.length + ' pessoa' + (entry.companions.length === 1 ? '' : 's') + ' — vamos adorar ter vocês lá.'
-        : 'Vamos adorar ter você lá.';
-      modalTitle.textContent = 'Confirmado!';
-      modalSub.textContent = 'Sua presença foi registrada. Se o WhatsApp não abriu sozinho, toque no botão abaixo para avisar Letícia e Eduardo.';
-    } else {
-      confirmTitle.textContent = 'Que pena!';
-      confirmSub.textContent = 'Obrigado por avisar — sentiremos sua falta.';
-      modalTitle.textContent = 'Recebemos seu aviso';
-      modalSub.textContent = 'Obrigado por avisar. Se o WhatsApp não abriu sozinho, toque no botão abaixo.';
-    }
-    modalOverlay.classList.add('show');
+      headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+      body: new URLSearchParams(dados).toString()
+    });
+    if (!r.ok) throw new Error('falha');
+  } catch (err) {
+    document.getElementById('erro').style.display = 'block';
+    return;
   }
-})();
+
+  let msg = `Olá, Letícia! Aqui é ${nome}. `;
+  if (vai === 'Sim') {
+    msg += 'Confirmo presença no almoço de casamento (06/03/2027).';
+    if (+qtd > 0) msg += ` Vou com ${qtd} acompanhante(s)` + (nomes ? `: ${nomes}.` : '.');
+    document.getElementById('mtitulo').textContent = 'Presença confirmada!';
+    document.getElementById('mtexto').textContent = `Obrigado, ${nome.split(' ')[0]}! Estamos felizes de ter você com a gente. Se quiser, avise a Letícia também pelo WhatsApp.`;
+  } else {
+    msg += 'Infelizmente não poderei ir ao almoço de casamento (06/03/2027), mas desejo muita felicidade a vocês!';
+    document.getElementById('mtitulo').textContent = 'Resposta enviada';
+    document.getElementById('mtexto').textContent = `Obrigado por avisar, ${nome.split(' ')[0]}. Vamos sentir sua falta!`;
+  }
+  document.getElementById('zap').href = `https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`;
+  modal.classList.add('on');
+  document.getElementById('fechar').focus();
+  form.reset();
+  extra.classList.remove('on');
+});
+
+document.getElementById('fechar').addEventListener('click', () => modal.classList.remove('on'));
+modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('on'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') modal.classList.remove('on'); });
 </script>
 </body>
 </html>
